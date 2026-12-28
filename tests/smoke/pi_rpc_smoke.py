@@ -7,7 +7,6 @@ Exit: 0 on success, 1 on failure.
 """
 
 import json
-import os
 import subprocess
 import sys
 import threading
